@@ -16,7 +16,7 @@ pub fn cv() -> Html {
         <div class="general">
             <nav class="back-row cv-actions" aria-label="CV navigation">
                 <Link<Route> to={Route::General}>{"← Back"}</Link<Route>>
-                <a class="pdf-download" href="assets/images/CV.pdf" download="OlegSidorenkovCV.pdf">
+                <a class="pdf-download" href="assets/files/CV.pdf" download="OlegSidorenkovCV.pdf">
                     <img src="assets/images/pdf.png" alt="" width="32" height="32" />
                     <span>{"Export as PDF"}</span>
                 </a>
@@ -149,13 +149,13 @@ pub fn cv() -> Html {
                     {group("System Design & Architecture", &[
                         html! { <>{"API (OpenAPI/Swagger, protobuf)"}</> },
                         html! { <>{"High Availability & High Load (CAP, caching, L4/L7 load balancing, profiling)"}</> },
-                        html! { <>{"Fault Tolerance (DRP, graceful shutdown, graceful degradation, backoff)"}</> },
-                        html! { <>{"Microservices & Async Intercommunication"}</> },
+                        html! { <>{"Fault Tolerance (DRP/DiRT, graceful shutdown, graceful degradation, backoff)"}</> },
+                        html! { <>{"Microservices & Async Intercommunication (back pressure, DLQ)"}</> },
                     ])}
                     {group("Security", &[
-                        html! { <>{"Keys and secrets ("}<strong>{"HashiCorp Vault"}</strong>{", OpenStack Barbican)"}</> },
+                        html! { <>{"Keys and secrets ("}<strong>{"HashiCorp Vault"}</strong>{", OpenStack Barbican, Cosign)"}</> },
                         html! { <>{"K8s (RBAC, Kyverno, image hardening, non-root, distroless)"}</> },
-                        html! { <>{"Scanners (Trivy, Linters)"}</> },
+                        html! { <>{"SAST / DAST (Trivy, Semgrep, Nuclei, Linters)"}</> },
                     ])}
                     {group("Testing", &[
                         html! { <>{"Unit/Fuzzing (mocks)"}</> },
@@ -169,7 +169,7 @@ pub fn cv() -> Html {
                         html! { <>{"PhD student (part-time), Economics, 2024–present"}</> },
                         html! { <><a href="https://www.hse.ru/en/ma/se"><strong>{"Master’s degree, Computer Science, HSE FCS, 2024–2026, GPA 8.1/10"}</strong></a></> },
                         html! { <><a href="https://www.hse.ru/en/ba/se">{"Bachelor’s degree, Computer Science, HSE FCS, 2020–2024, GPA 8.65/10"}</a></> },
-                        html! { <><a href="https://fiw.thws.de/en">{"External student for 1 semester at THWS, 2023"}</a></> },
+                        html! { <><a href="https://fiw.thws.de/en">{"External student for 1 semester at THWS, 2023, GPA 1.25 / 5.0 (German grades)"}</a></> },
                     ])}
                     {group("Certifications", &[html! { <><a href="https://drive.google.com/file/d/1dNdwlJjCvLXMYr3e4lWZTAZ60QOuLenm/view?usp=sharing">{"Tinkoff SRE"}</a></> }])}
                 </section>
@@ -193,7 +193,7 @@ pub fn cv() -> Html {
                     <p>{"K8s Control Plane component that encrypts Secrets and ConfigMaps via Vault. Thus, entities stored in ETCD are secured. I’ve implemented userpass auth integration"}</p>
                     <p class="stack">{"Stack: Go, Kubernetes, HashiCorp Vault"}</p>
                     <h3><a href="https://github.com/2Delight/devsecmlops-template">{"DevSecMLOpsTemplate"}</a></h3>
-                    <p>{"Template for secure deployment of ML services based on CRDs/Terraform entities for integrating with trusted model registry and Kyverno policies over S3 and Vault"}</p>
+                    <p>{"Template for secure deployment of ML services based on trusted model registry (managed by Terraform/CRDs) and Kyverno policies over S3, Cosign, and Vault"}</p>
                     <p class="stack">{"Stack: Go, K8s, CRD, Kyverno, Helm, GitLab CI/CD, AWS S3, ArgoCD, Terraform, Vault"}</p>
                     <h3>{"Go-libs"}</h3>
                     <p><a href="https://github.com/olegdayo/omniconv">{"Declarative type conversion"}</a>{", "}<a href="https://github.com/olegdayo/slru">{"LRU-cache"}</a></p>
