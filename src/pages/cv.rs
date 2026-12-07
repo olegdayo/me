@@ -128,13 +128,13 @@ pub fn cv() -> Html {
                     <h2>{"Skills"}</h2>
                     {group("Development", &[
                         html! { <><strong>{"Go"}</strong>{" (Backend, distributed systems, CLIs, automation, pprof)"}</> },
-                        html! { <>{"Rust, C, Shell/Bash, Python"}</> },
+                        html! { <>{"Rust, C, Shell / Bash, Python (systems programming, scripting)"}</> },
                         html! { <>{"Databases ("}<strong>{"PostgreSQL"}</strong>{", ClickHouse, Redis, MongoDB, ETCD, S3)"}</> },
-                        html! { <>{"Queues/Event Streaming ("}<strong>{"Kafka"}</strong>{")"}</> },
+                        html! { <>{"Queues / Event Streaming ("}<strong>{"Kafka"}</strong>{")"}</> },
                     ])}
                     {group("Operations", &[
                         html! { <><strong>{"Linux"}</strong>{" (administration, containerisation, networking, ptrace, strace, perf)"}</> },
-                        html! { <><strong>{"Kubernetes"}</strong>{" (Helm, CRD, CRI/CNI/CSI, Docker images)"}</> },
+                        html! { <><strong>{"Kubernetes"}</strong>{" (Helm, CRD, CRI, CNI, CSI, Docker images)"}</> },
                         html! { <>{"Networking (TCP/IP, HTTP, gRPC, NetBox, eBPF, DPDK)"}</> },
                         html! { <>{"CI/CD (GitHub Actions, GitLab CI/CD, Jenkins, ArgoCD)"}</> },
                         html! { <>{"IaC (Terraform, Ansible)"}</> },
@@ -148,7 +148,7 @@ pub fn cv() -> Html {
                     ])}
                     {group("System Design & Architecture", &[
                         html! { <>{"API (OpenAPI/Swagger, protobuf)"}</> },
-                        html! { <>{"High Availability & High Load (CAP, caching, L4/L7 load balancing, profiling)"}</> },
+                        html! { <>{"High Availability & High Load (CAP, caching, L4 / L7 load balancing, profiling)"}</> },
                         html! { <>{"Fault Tolerance (DRP/DiRT, graceful shutdown, graceful degradation, backoff)"}</> },
                         html! { <>{"Microservices & Async Intercommunication (back pressure, DLQ)"}</> },
                     ])}
@@ -158,8 +158,8 @@ pub fn cv() -> Html {
                         html! { <>{"SAST / DAST (Trivy, Semgrep, Nuclei, Linters)"}</> },
                     ])}
                     {group("Testing", &[
-                        html! { <>{"Unit/Fuzzing (mocks)"}</> },
-                        html! { <>{"Integration/Acceptance/E2E (TestContainers, Terraform)"}</> },
+                        html! { <>{"Unit, Fuzzing (mocks)"}</> },
+                        html! { <>{"Integration, Acceptance, E2E (TestContainers, Terraform)"}</> },
                     ])}
                 </section>
 
@@ -193,7 +193,7 @@ pub fn cv() -> Html {
                     <p>{"K8s Control Plane component that encrypts Secrets and ConfigMaps via Vault. Thus, entities stored in ETCD are secured. I’ve implemented userpass auth integration"}</p>
                     <p class="stack">{"Stack: Go, Kubernetes, HashiCorp Vault"}</p>
                     <h3><a href="https://github.com/2Delight/devsecmlops-template">{"DevSecMLOpsTemplate"}</a></h3>
-                    <p>{"Template for secure deployment of ML services based on trusted model registry (managed by Terraform/CRDs) and Kyverno policies over S3, Cosign, and Vault"}</p>
+                    <p>{"Template for secure deployment of ML services based on trusted model registry (managed by Terraform / CRDs) and Kyverno policies over S3, Cosign, and Vault"}</p>
                     <p class="stack">{"Stack: Go, K8s, CRD, Kyverno, Helm, GitLab CI/CD, AWS S3, ArgoCD, Terraform, Vault"}</p>
                     <h3>{"Go-libs"}</h3>
                     <p><a href="https://github.com/olegdayo/omniconv">{"Declarative type conversion"}</a>{", "}<a href="https://github.com/olegdayo/slru">{"LRU-cache"}</a></p>
